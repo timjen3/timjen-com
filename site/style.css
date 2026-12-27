@@ -1,20 +1,4 @@
-:root {
-  --bg: #fafbfa;
-  --text: #18211e;
-  --muted: #5b6863;
-  --line: #d9dfdc;
-  --accent: #1d5c4d;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #131917;
-    --text: #e6ece9;
-    --muted: #9aa8a2;
-    --line: #2c3632;
-    --accent: #7fd0b8;
-  }
-}
+/* Colors and fonts come from theme.css. */
 
 * {
   box-sizing: border-box;
@@ -24,7 +8,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font: 1.0625rem/1.5 system-ui, sans-serif;
+  font: 1.0625rem/1.5 var(--sans, sans-serif);
 }
 
 main {

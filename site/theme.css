@@ -1,0 +1,28 @@
+/* Colors and fonts shared by timjen.com and wiki.timjen.com, which both load this file.
+   Keep it to variables, and don't rename or remove one without updating every site. */
+
+:root {
+  --bg: #fafbfa;
+  --surface: #f0f3f1; /* Code blocks and form fields */
+  --text: #18211e;
+  --muted: #5b6863;
+  --line: #d9dfdc;
+  --accent: #1d5c4d;
+  --warn: #8a5a00;
+  --string: #7a4a12; /* Quoted text in code */
+  --sans: system-ui, sans-serif;
+  --mono: ui-monospace, "Cascadia Code", Menlo, Consolas, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #131917;
+    --surface: #1b2320;
+    --text: #e6ece9;
+    --muted: #9aa8a2;
+    --line: #2c3632;
+    --accent: #7fd0b8;
+    --warn: #e0b060;
+    --string: #dcb48a;
+  }
+}

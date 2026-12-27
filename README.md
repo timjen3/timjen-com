@@ -7,7 +7,8 @@ The landing page at [timjen.com](https://timjen.com): a single page of links, wr
 Everything in `site/` is published as is. Nothing outside that folder is.
 
 - `index.html`: the page and its links
-- `style.css`: styles, including dark mode colors
+- `style.css`: the page's layout and styles
+- `theme.css`: colors, dark mode colors, and fonts, [shared with other sites](#shared-theme)
 - `404.html`: the error page
 - `favicon.svg`: the tab icon
 
@@ -18,6 +19,19 @@ bash scripts/serve.sh
 ```
 
 Edits show up on refresh. To use another port, pass it as an argument: `bash scripts/serve.sh 3000`.
+
+## Shared theme
+
+The [wiki](https://github.com/timjen3/wiki-timjen-com) also loads `https://timjen.com/theme.css`, so deploying a change to it updates both sites. Browsers can take about 10 minutes to pick it up.
+
+- Changing a value is safe. Check it on both sites, in light and dark mode.
+- Before renaming or removing a variable, update every site that uses it.
+
+To use the theme on another site, load it before that site's own styles, then use the variables:
+
+```html
+<link rel="stylesheet" href="https://timjen.com/theme.css">
+```
 
 ## Deploying
 
